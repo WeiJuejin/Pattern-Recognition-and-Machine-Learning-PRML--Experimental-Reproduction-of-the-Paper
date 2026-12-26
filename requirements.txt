@@ -1,0 +1,6 @@
+# 复现环境实测版本（CPU 训练即可复现，GPU 非必需）
+# Python >= 3.10
+torch==2.15.0        # +cpu 版即可：pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+matplotlib==3.10.9
+scipy==1.18.1

@@ -1,0 +1,9 @@
+# 数据集（体积大，不入库：按 README 第四节下载后放到 data/）
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# 运行期缓存（可再生成）
+results/_math_cache/
